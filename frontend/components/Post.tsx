@@ -11,8 +11,8 @@ export default function Post({ post }: { post: (typeof posts)[number] }) {
     const likes = new Intl.NumberFormat("en", { notation: "compact" }).format(post.likes + (liked ? 1 : 0));
 
     return (
-        <article className="mx-auto mb-10 w-full max-w-[586px]">
-            <div className={`relative aspect-[4/5] rounded-md border border-white/15 bg-linear-to-b ${post.art}`}>
+        <article className="mx-auto mb-10 w-full max-w-146.5">
+            <div className={`relative aspect-4/5 rounded-md border border-white/15 bg-red-900 ${post.art}`}>
                 <header className="flex items-center gap-3 p-4">
                     <Avatar name={post.user} />
                     <div className="flex-1 text-sm">

@@ -10,5 +10,7 @@ export const suggestions = [
 
 export const posts = [
     { user: "trailrunner", time: "1h", caption: "I climbed all the temple steps without stopping", likes: 399000, comments: "2,473", reposts: "7,373", art: "from-sky-700 via-rose-500 to-amber-400" },
-    { user: "kathmandu_daily", time: "1h", caption: "Evening light over the valley", likes: 1204, comments: "88", reposts: "31", art: "from-indigo-900 via-purple-600 to-orange-300" },
+    { user: "trailrunner", time: "1h", caption: "I climbed all the temple steps without stopping", likes: 399000, comments: "2,473", reposts: "7,373", art: "from-sky-700 via-rose-500 to-amber-400" },
+    { user: "trailrunner", time: "1h", caption: "I climbed all the temple steps without stopping", likes: 399000, comments: "2,473", reposts: "7,373", art: "from-sky-700 via-rose-500 to-amber-400" },
+    { user: "trailrunner", time: "1h", caption: "I climbed all the temple steps without stopping", likes: 399000, comments: "2,473", reposts: "7,373", art: "from-sky-700 via-rose-500 to-amber-400" },
 ];
