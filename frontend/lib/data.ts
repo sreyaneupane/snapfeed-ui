@@ -9,8 +9,8 @@ export const suggestions = [
 ];
 
 export const posts = [
-    { user: "trailrunner", time: "1h", caption: "I climbed all the temple steps without stopping", likes: 399000, comments: "2,473", reposts: "7,373", art: "from-sky-700 via-rose-500 to-amber-400" },
-    { user: "trailrunner", time: "1h", caption: "I climbed all the temple steps without stopping", likes: 399000, comments: "2,473", reposts: "7,373", art: "from-sky-700 via-rose-500 to-amber-400" },
-    { user: "trailrunner", time: "1h", caption: "I climbed all the temple steps without stopping", likes: 399000, comments: "2,473", reposts: "7,373", art: "from-sky-700 via-rose-500 to-amber-400" },
-    { user: "trailrunner", time: "1h", caption: "I climbed all the temple steps without stopping", likes: 399000, comments: "2,473", reposts: "7,373", art: "from-sky-700 via-rose-500 to-amber-400" },
+    { user: "trailrunner", time: "1h", caption: "I climbed all the temple steps without stopping", likes: 399000, comments: "2,473", reposts: "7,373", art: "from-sky-700 via-rose-500 to-amber-400", image: "/post.jpg" },
+    { user: "trailrunner", time: "1h", caption: "I climbed all the temple steps without stopping", likes: 399000, comments: "2,473", reposts: "7,373", art: "from-sky-700 via-rose-500 to-amber-400", image: "/post.jpg" },
+    { user: "trailrunner", time: "1h", caption: "I climbed all the temple steps without stopping", likes: 399000, comments: "2,473", reposts: "7,373", art: "from-sky-700 via-rose-500 to-amber-400", image: "/post.jpg" },
+    { user: "trailrunner", time: "1h", caption: "I climbed all the temple steps without stopping", likes: 399000, comments: "2,473", reposts: "7,373", art: "from-sky-700 via-rose-500 to-amber-400", image: "/post.jpg" },
 ];

@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Heart, MessageCircle, Repeat2, Send, Bookmark, VolumeX, Volume2, Ellipsis } from "lucide-react";
 import type { posts } from "@/lib/data";
 import Avatar from "./Avatar";
+import Image from "next/image";
 
 export default function Post({ post }: { post: (typeof posts)[number] }) {
     const [liked, setLiked] = useState(false);
@@ -13,7 +14,8 @@ export default function Post({ post }: { post: (typeof posts)[number] }) {
     return (
         <article className="mx-auto mb-10 w-full max-w-146.5">
             <div className={`relative aspect-4/5 rounded-md border border-white/15 bg-red-900 ${post.art}`}>
-                <header className="flex items-center gap-3 p-4">
+                <Image src={post.image} alt={post.caption} fill sizes="586px" className="rounded-md object-cover" />
+                <header className="relative flex items-center gap-3 p-4">
                     <Avatar name={post.user} />
                     <div className="flex-1 text-sm">
                         <p className="font-semibold">{post.user} <span className="font-normal">• {post.time}</span></p>
